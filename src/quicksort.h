@@ -10,6 +10,7 @@ typedef struct {
     size_t right;          /* 右边界索引 */
     int max_threads;       /* 最大可用线程数 */
     int current_threads;   /* 当前已使用线程数 */
+    int _heap_allocated;   /* 标记：是否为堆分配 (1=是, 0=否) */
 } sort_args_t;
 
 /* 并行快速排序函数 */
